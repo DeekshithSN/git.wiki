@@ -19,12 +19,19 @@ commands | description
 `git status -s` |  Short status
 
 ### Committing the staged files
-`git commit -m “Message”` --> Commits with a one-line message
-git commit # Opens the default editor to type a long message
-Skipping the staging area
-git commit -am “Message”
-Removing files
-git rm file1.js # Removes from working directory and staging area
-git rm --cached file1.js # Removes from staging area only
-Renaming or moving files
+
+commands | description 
+---------|--------------
+`git commit -m “Message”` | Commits with a one-line message
+`git commit` | Opens the default editor to type a long message
+
+
+### Removing files
+
+command | Description 
+---------|----------
+`git rm file1.js` | Removes from working directory and staging area
+`git rm --cached file1.js` | Removes from staging area only
+
+### Renaming or moving files
 git mv file1.js file1.txt
