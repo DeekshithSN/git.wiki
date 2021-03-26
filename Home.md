@@ -1,1 +1,1 @@
-Welcome to the Git wiki!
+for more refer https://github.com/DeekshithSN/cheatsheet/blob/master/git_basics.md
